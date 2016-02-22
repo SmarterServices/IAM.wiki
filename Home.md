@@ -1,6 +1,8 @@
 #Introduction 
 
-IAM is a service that helps securely control access to your resource. A resource can be any information that can be accessed using any api. A user might have read access. He might not have write permission. Who has permission to what action on a resource is defined by a policy. This policy file is human readable and it is very easy to add or remove permissions for an user to any resource. 
+IAM is a format (syntax) that helps securely control access to your applications at the resource level. A resource can be any information that can be accessed using any api. A user might have read access. He might not have write permission. Who has permission to what action on a resource is defined by a policy. This policy file is human readable and it is very easy to add or remove permissions for an user to any resource. 
+
+This library was largely inspirded by the [AWS IAM](http://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) service.  Unlike AWS, this library does not actually provide any "server" component, rather it simply defines the standard format that can be integrated into another authentication service.  For example, SmarterServices has an a dedicated service that handles all things authentication including authenticating users, maintaining state, etc.  This service utilizes the IAM format and libraries.
  
 #Resource
 
@@ -15,7 +17,7 @@ ssrn:partition:service:region:account:resource
 - ```service``` identifies the service. For example, in the context of SmarterServices this is ```sm``` for SmarterMeasure and ```sp``` for SmarterProctoring.
 - ```region``` the region that should be restricted to.  This can be left blank to allow access across any region.
 - ```account``` is the account ID with no hyphens (for example, 123456789012).
-- ```resource``` is the portion that identifies the specific resource by name.
+- ```resource``` is the portion that identifies the specific resource by name.  In general this carries a syntax of ```resource-type/id```.  However this can be extended upon to have as many ```/``` segments as you wish.
 
 Here is an example:
 

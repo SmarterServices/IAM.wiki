@@ -89,7 +89,15 @@ Likewise if you wanted indicate that the user should not have access to delete a
 
 > Notice in both statements above we are omitting the region with by specifying ```::```.  This means the user will not be allowed to preform this action regardless of the server that the request is made to.
 
+# Policy Evaluation Logic
 
+When a request is made, the IAM service decides whether a given request should be allowed or denied. The evaluation logic follows these rules:
+
+* By default, all requests are denied.
+* An explicit allow overrides this default.
+* An explicit deny overrides any allows.
+
+The order in which the policies are evaluated has no effect on the outcome of the evaluation. All policies are evaluated, and the result is always that the request is either allowed or denied.
 
  
     

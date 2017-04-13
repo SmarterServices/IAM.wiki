@@ -1,10 +1,10 @@
-#Introduction 
+# Introduction 
 
 IAM is a format (syntax) that helps securely control access to your applications at the resource level. A resource can be any information that can be accessed using any api. A user might have read access. He might not have write permission. Who has permission to what action on a resource is defined by a policy. This policy file is human readable and it is very easy to add or remove permissions for an user to any resource. 
 
 This library was largely inspirded by the [AWS IAM](http://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html) service.  Unlike AWS, this library does not actually provide any "server" component, rather it simply defines the standard format that can be integrated into another authentication service.  For example, SmarterServices has an a dedicated service that handles all things authentication including authenticating users, maintaining state, etc.  This service utilizes the IAM format and libraries.
  
-#Resource
+# Resource
 
 So there is this concept of a Resource. A resource needs to have a naming convention. The naming convention that we have adopted here is inspired from Amazon Resource Naming Format(ARN) which is used for AWS IAM.  We have prefixed ours as ```ssrn``` (SmarterServices Resource Name).  The format of the Resource Naming Format should be as follows:
 

@@ -44,7 +44,7 @@ The keys can have the following name spaces which will all then carry their own 
 ```
 
 ## Multiple Value Conditions
-**_This is currently not supported but this is how we want it to work._**
+**_This is currently not supported but this is how we want it to work. The information below mirrors what AWS does, we would like to implement very similar to this._**
 
 A Condition element can contain multiple conditions, and each condition can contain multiple key-value pairs. The following figure illustrates this. Unless otherwise specified, all keys can have multiple values.
 

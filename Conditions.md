@@ -27,15 +27,16 @@ The keys can have the following name spaces which will all then carry their own 
 | userSid  | The sid of the user that the key should be limited to. |
 | schedulingModule  | The scheduling module value that the key should be limited to. If the user attempts to make a request to a session that does not have this module, it will be denied. |
 
+The condition below will only allow the key to access sessions that were proctored by a specific proctor account.
 ```json
-// the condition below will only allow the key to access sessions that were proctored by a specific proctor account.
 "Condition": {
    "Equals" : {
      "session:proctorAccountSid" : "PAxx"
    }
 }
-
-// the condition below will only allow the key to access sessions that where scheduled using the register-blast scheduling module.
+```
+The condition below will only allow the key to access sessions that where scheduled using the register-blast scheduling module.
+```json
 "Condition": {
    "Equals" : {
      "session:schedulingModule" : "register-blast"
